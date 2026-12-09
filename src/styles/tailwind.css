@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  html.dark body {
+    background-color: #0f172a;
+    color: #f8fafc;
+  }
+  html.dark body .bg-white {
+    background-color: #1e293b !important;
+  }
+  html.dark body .bg-slate-50 {
+    background-color: #1e293b !important;
+  }
+  html.dark body .bg-slate-100 {
+    background-color: #334155 !important;
+  }
+  html.dark body .border-slate-100,
+  html.dark body .border-slate-200,
+  html.dark body .border-slate-300 {
+    border-color: #475569 !important;
+  }
+  html.dark body .text-slate-900 { color: #f1f5f9 !important; }
+  html.dark body .text-slate-700 { color: #cbd5e1 !important; }
+  html.dark body .text-slate-600 { color: #94a3b8 !important; }
+  html.dark body .text-slate-500 { color: #64748b !important; }
+}
+
+@layer components {
+  .memory-card {
+    @apply bg-white rounded-xl border border-slate-200 p-4 shadow-sm hover:shadow-md transition-shadow;
+  }
+  .btn-primary {
+    @apply bg-slate-900 text-white px-4 py-2 rounded-lg font-medium hover:bg-slate-800 transition-colors;
+  }
+  .input-field {
+    @apply w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-slate-900 focus:border-transparent outline-none;
+  }
+  html.dark .memory-card {
+    @apply bg-slate-900/50 border-slate-800 text-slate-100 shadow-none;
+  }
+  html.dark .memory-card:hover {
+    @apply shadow-none;
+  }
+  html.dark .input-field {
+    @apply bg-slate-900 border-slate-700 text-slate-100 focus:ring-slate-400;
+  }
+  html.dark .btn-primary {
+    @apply bg-slate-800 hover:bg-slate-700;
+  }
+}
+
